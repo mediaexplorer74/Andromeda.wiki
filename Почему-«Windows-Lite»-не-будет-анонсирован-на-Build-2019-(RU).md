@@ -4,6 +4,9 @@ URL: https://thecommunity.ru/microsoft/windows/6696-perevod-pochemu-windows-lite
 
 Автор: [Kapranov](https://thecommunity.ru/user/Kapranov/) 01 мая 2019 в 20:08
 
+![image](https://user-images.githubusercontent.com/12032735/229475728-f85abac8-62e1-4b7b-a783-dad1e482a077.png)
+
+
 В течение последних нескольких месяцев было много разговоров о проекте под кодовым названием «Windows Lite», который разрабатывается внутри Microsoft и является новой версией Windows на базе Windows Core OS, изначально создавшейся в качестве современной платформы для новых устройств. Эта версия Windows будет работать на складных ПК и лёгких вычислительных устройствах, аналогичных iPad и девайсам на Chrome OS. Предполагалось, что анонс Windows Lite может состояться на конференции разработчиков Build 2019, так как именно там это, возможно, имело бы наибольший смысл. Так, например, Windows 8 была анонсирована на Build.
 
 Windows Lite не покажут на Build 2019
