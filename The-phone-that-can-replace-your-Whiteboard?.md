@@ -22,5 +22,4 @@ CONTINUE READING “The phone that can replace your Whiteboard?”
 
 	• Tags[OS](https://gus33000.me/tag/os/), [PPIPro](https://gus33000.me/tag/ppipro/), [Surface Hub](https://gus33000.me/tag/surface-hub/), [Windows 10 on ARM](https://gus33000.me/tag/windows-10-on-arm/), [Windows on ARM](https://gus33000.me/tag/windows-on-arm/)
 
-### Categories
-[LUMIAS](https://gus33000.me/category/lumias/)
+Categories : [LUMIAS](https://gus33000.me/category/lumias/)
