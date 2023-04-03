@@ -1,12 +1,12 @@
 Welcome to the Andromeda wiki!
 
+![image](https://user-images.githubusercontent.com/12032735/229476487-d3459520-4cc9-47f2-bcb1-314d0f40f154.png)
+
 Andromeda project - related docs / notes / etc.
 
 ![image](https://user-images.githubusercontent.com/12032735/229472116-1f94798e-7994-4a4e-8c77-fb9cefc5f3b7.png)
 
-![image](https://user-images.githubusercontent.com/12032735/229472681-cf084a08-e403-4e3b-9499-37887672ee93.png)
-
-![image](https://user-images.githubusercontent.com/12032735/229473127-c95ccdd5-0e5c-46b0-8cb5-005bb7983550.png)
+![image](https://user-images.githubusercontent.com/12032735/229476297-4bf6f030-11b9-4e4a-a4fb-f9babbd5eb70.png)
 
 ![image](https://user-images.githubusercontent.com/12032735/229473342-71a3f91f-2ad3-4c38-a4ba-9c63c86e1385.png)
 
