@@ -12,12 +12,13 @@ PUBLISHED JAN 26, 2022
 
 Andromeda OS on Surface Duo would've been the closest thing to a Windows Phone revival, but Microsoft nixed it a few years ago and never looked back.
 
-Windows Andromeda OS
 
-[Microsoft's](https://screenrant.com/tag/microsoft) first dual-screen phone, the Surface Duo, was in development hell for quite some time. So, it wasn't surprising to see the phone ship with outdated hardware yet still rocking an eye-watering price tag. It didn't help that the phone's software was a buggy mess, and the update situation didn't instill much confidence in its future either. However, the Android-powered Surface Duo originally began its journey as Project Andromeda.
+Microsoft's first dual-screen phone, the Surface Duo, was in development hell for quite some time. So, it wasn't surprising to see the phone ship with outdated hardware yet still rocking an eye-watering price tag. It didn't help that the phone's software was a buggy mess, and the update situation didn't instill much confidence in its future either. However, the Android-powered Surface Duo originally began its journey as Project Andromeda.
 
 
 More importantly, it was supposed to run a custom version of Windows that was internally in development under the codename Andromeda OS. It was built upon Windows Core OS (WCOS), a barebones base version of Windows that can be adapted to run on a diverse array of hardware. It can be found powering [devices such as Microsoft HoloLens 2](https://screenrant.com/nasa-astronaut-microsoft-hololens-hardware-upgrade-ar/) glasses and also forms the foundations of Windows 10X as well. Microsoft eventually canceled the Andromeda OS and decided to go with Android for the Surface Duo and its successor.
+
+With the death of Andromeda OS, Microsoft killed the dreams of seeing Windows on the phone again, and the world didn't get to see what it was all about. However, [WindowsCentral's](https://www.windowscentral.com/andromeda-os-hands-video) Zac Bowden got his hands on a pre-release build of Andromeda OS on the Lumia 950, giving a glimpse of what a Windows-based OS would have looked like [running on a dual-screen device](https://screenrant.com/asus-zenbook-17-fold-oled-foldable-laptop-gorgeous/). The similarities with Windows Phone / Mobile OS are apparent, but there are some neat tricks too. For example, users could directly scribble notes on the lock screen without opening an app or performing an on-screen gesture. Then, a Journal tool acted as a digital canvas that always runs in the background to let users quickly write notes, add images, etc., while all apps and other system UI elements ran on top of it.
 
 ## A Peek At What Could've Been
 
